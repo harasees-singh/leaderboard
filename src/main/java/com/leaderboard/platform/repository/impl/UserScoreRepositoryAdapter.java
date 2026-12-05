@@ -11,12 +11,12 @@ import java.util.Optional;
 
 @Repository
 @Primary
-public class JpaUserScoreRepositoryImpl implements UserScoreRepository {
+public class UserScoreRepositoryAdapter implements UserScoreRepository {
     
     private final JpaUserScoreRepository jpaRepository;
     
     @Autowired
-    public JpaUserScoreRepositoryImpl(JpaUserScoreRepository jpaRepository) {
+    public UserScoreRepositoryAdapter(JpaUserScoreRepository jpaRepository) {
         this.jpaRepository = jpaRepository;
     }
     

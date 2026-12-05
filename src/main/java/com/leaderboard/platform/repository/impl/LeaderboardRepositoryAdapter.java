@@ -10,12 +10,12 @@ import java.util.Optional;
 
 @Repository
 @Primary
-public class JpaLeaderboardRepositoryImpl implements LeaderboardRepository {
+public class LeaderboardRepositoryAdapter implements LeaderboardRepository {
     
     private final JpaLeaderboardRepository jpaRepository;
     
     @Autowired
-    public JpaLeaderboardRepositoryImpl(JpaLeaderboardRepository jpaRepository) {
+    public LeaderboardRepositoryAdapter(JpaLeaderboardRepository jpaRepository) {
         this.jpaRepository = jpaRepository;
     }
     
